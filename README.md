@@ -10,7 +10,7 @@ A mysterious traveler awakens in an unfamiliar world with no memory of her past.
 
 ## Project status
 
-*Updated November 23, 2026.*
+*Updated December 2, 2026.*
 
 - **Shinseiki Odysselya** is at **English v0.9**, the first public release. It includes
   English for all 5,301 extracted dialogue entries, translated menus, the
@@ -18,11 +18,13 @@ A mysterious traveler awakens in an unfamiliar world with no memory of her past.
   an English walkthrough through Chapter 4 and an English-labeled 550 BC
   world map. Later chapters still need broader playtesting, and some title,
   chapter, and credits graphics remain in Japanese.
-- **Shinseiki Odysselya II** is in development. The **November 23 playtest**
+- **Shinseiki Odysselya II** is in development. The **December 2 playtest**
   includes English for all **6,758 text entries in the current script
-  index**. The opening has been tested through the exit from Sparta. Later
-  scenes still need in-game testing, and menu, battle, and graphics text
-  remain in development.
+  index**. Recent updates translate boss names, victory and item pickup
+  notices, ambush banners, and spell captions. They also improve dialogue
+  name spacing, shop and save screens, and Status alignment. The opening
+  has been tested through the exit from Sparta. Later scenes and remaining
+  menu, battle, and graphics text still need in-game testing.
 
 The project-specific development tools are private.
 
