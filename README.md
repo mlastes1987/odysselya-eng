@@ -10,21 +10,23 @@ A mysterious traveler awakens in an unfamiliar world with no memory of her past.
 
 ## Project status
 
-*Updated December 2, 2026.*
+*Updated December 5, 2026.*
 
-- **Shinseiki Odysselya** is at **English v0.9**, the first public release. It includes
-  English for all 5,301 extracted dialogue entries, translated menus, the
-  Assist menu, and a fix for Troy’s garbled battle cry. The download includes
-  an English walkthrough through Chapter 4 and an English-labeled 550 BC
-  world map. Later chapters still need broader playtesting, and some title,
-  chapter, and credits graphics remain in Japanese.
-- **Shinseiki Odysselya II** is in development. The **December 2 playtest**
+- **Shinseiki Odysselya — English v0.91** fixes garbled window borders after
+  saving to the third slot and polishes 19 dialogue entries. The title screen
+  reads **eng v0.91**. The patch includes English for all 5,301 extracted
+  dialogue entries, translated menus, and the Assist menu. The v0.91 package
+  includes the English walkthrough through the ending and an English-labeled
+  550 BC world map. Later chapters still need broader playtesting, and some
+  title, chapter, and credits graphics remain in Japanese.
+- **Shinseiki Odysselya II** is in development. The **December 4 playtest**
   includes English for all **6,758 text entries in the current script
-  index**. Recent updates translate boss names, victory and item pickup
-  notices, ambush banners, and spell captions. They also improve dialogue
-  name spacing, shop and save screens, and Status alignment. The opening
-  has been tested through the exit from Sparta. Later scenes and remaining
-  menu, battle, and graphics text still need in-game testing.
+  index**. Recent updates improve name spacing in battle, the party panel,
+  Status, and the save and load screens. Chest messages show item names with
+  punctuation, and magic victories show English captions when a school is
+  learned or levels up. The opening has been tested through the exit from
+  Sparta. Later scenes and remaining menu, battle, and graphics text still
+  need in-game testing.
 
 The project-specific development tools are private.
 
